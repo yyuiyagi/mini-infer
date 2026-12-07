@@ -1,0 +1,7 @@
+torch==2.14.1+cpu
+transformers==5.20.2
+huggingface-hub==2.6.0
+safetensors==0.8.0
+accelerate==1.15.0
+sentencepiece==0.2.3
+tokenizers==0.23.3
